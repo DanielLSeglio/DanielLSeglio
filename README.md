@@ -6,7 +6,7 @@ Atuante na área de **Cibersegurança**, em busca do meu primeiro emprego na ár
 
 ### 🎓 Formação:
 
-- **Cursando Cyber Segurança, FIAP** – 2026 ~ 2027
+- **Cursando Cyber Segurança, FIAP** – 2025 ~ 2026
 
 ### 📝 Linguagens que conheço:
 
