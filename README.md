@@ -29,7 +29,7 @@ Atuante na área de **Cibersegurança**, em busca do meu primeiro emprego na ár
 - **[Inglês, Cidadão Pró-Mundo]**: 2023 - 2028
 - **[Pacote Office, Fundação Bradesco]: 2024**  
 - **[Lógica de Programação em JavaScript, Alura]: 2024**
-- **[Introdução em GTML e CSS, Alura]: 2024**
+- **[Introdução em HTML e CSS, Alura]: 2024**
 
 ### 🚀 Projetos:
 
