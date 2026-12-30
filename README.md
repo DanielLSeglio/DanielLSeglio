@@ -6,7 +6,7 @@ Minha base prática reúne AWS, redes, Linux, Windows, Python, segurança, foren
 
 ## Projetos em destaque
 
-- **[Cloud4ce](https://dznuqn3lt7ecy.cloudfront.net/)** (TCC da Escola da Nuvem): contador de acessos serverless na AWS. Fui Tech Lead de uma equipe de sete pessoas e respondi por S3, CloudFront, WAF, Shield Standard e API Gateway. A arquitetura também usou Lambda, DynamoDB, CloudWatch, Budgets e entrega automatizada com GitHub, CodePipeline e CodeBuild.
+- **[Cloud4ce](https://github.com/DanielLSeglio/Cloud4ce)** (TCC da Escola da Nuvem): contador de acessos serverless na AWS. Fui Tech Lead de uma equipe de sete pessoas e respondi por S3, CloudFront, WAF, Shield Standard e API Gateway. A arquitetura também usou Lambda, DynamoDB, CloudWatch, Budgets e entrega automatizada com GitHub, CodePipeline e CodeBuild.
 - **[Sentinel-Core](https://github.com/DanielLSeglio/Sentinel-Core)** (Challenge FIAP): automação de SOC em Python, com correlação de alertas, dashboard em Streamlit e runbooks em PowerShell. Liderei uma equipe de cinco pessoas.
 - **[Projeto de redes no Packet Tracer](https://github.com/DanielLSeglio/Projeto-de-Redes-Projeto-Inovae---CPT-)**: roteamento com RIP, OSPF e BGP, VLANs, DNS, NAT, IPv4 e IPv6 e Wi-Fi corporativo com WPA2, WPA3 e EAP, simulando um ambiente corporativo.
 
